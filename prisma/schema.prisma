@@ -7,8 +7,20 @@ datasource db {
 }
 
 model User {
-  id        String   @id @default(uuid())
-  email     String   @unique
+  id        String     @id @default(uuid())
+  email     String     @unique
   password  String
-  createdAt DateTime @default(now())
+  documents Document[]
+  createdAt DateTime   @default(now())
+}
+
+model Document {
+  id         String   @id @default(uuid())
+  filename   String
+  mimetype   String
+  path       String
+  status     String   @default("UPLOADED")
+  userId     String
+  user       User     @relation(fields: [userId], references: [id])
+  createdAt  DateTime @default(now())
 }
