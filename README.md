@@ -1,19 +1,24 @@
-# 📄 RAG Document QA Platform
+# 🔐 Backend de Autenticação
 
-Plataforma backend que permite **upload de documentos por usuário** e realização de **perguntas baseadas exclusivamente no conteúdo desses documentos**, utilizando a técnica de **Retrieval-Augmented Generation (RAG)**.
-
-O sistema é **multiusuário**, seguro e escalável, demonstrando na prática a integração entre **APIs backend modernas** e **modelos de linguagem (LLMs)**.
-
----
+Backend simples para **registro e login de usuários**, com autenticação segura via **JWT**.  
+Projetado para servir como base para aplicações que necessitam de controle de acesso.
 
 ## 🚀 Funcionalidades
 
-- 🔐 Autenticação com JWT
-- 👤 Isolamento de dados por usuário (multi-tenant)
-- 📎 Upload de documentos (PDF, DOCX, TXT)
-- ⚙️ Processamento assíncrono de documentos
-- 🧠 Indexação semântica com embeddings
-- 🔍 Busca vetorial filtrada por documento
-- 💬 Perguntas e respostas baseadas em RAG
-- 🕘 Histórico de perguntas e respostas
-- 📊 Status de processamento dos documentos
+- Registro de usuários
+- Login com autenticação JWT
+- Proteção de rotas autenticadas
+- API REST
+
+## 🛠️ Tecnologias
+
+- Node.js
+- Fastify
+- Prisma ORM
+- PostgreSQL
+- JWT
+- Docker
+
+## 🎯 Objetivo
+
+Fornecer uma base sólida e organizada para sistemas que exigem autenticação de usuários.
