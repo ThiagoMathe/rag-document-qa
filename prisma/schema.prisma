@@ -13,3 +13,14 @@ model User {
   documents Document[]
   createdAt DateTime   @default(now())
 }
+
+model Document {
+  id         String   @id @default(uuid())
+  filename   String
+  mimetype   String
+  path       String
+  status     String   @default("UPLOADED")
+  userId     String
+  user       User     @relation(fields: [userId], references: [id])
+  createdAt  DateTime @default(now())
+}
